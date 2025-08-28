@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apresentação - Magalu</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #1a237e, #3949ab, #6a1b9a);
+      background-size: 300% 300%;
+      animation: gradientMove 12s ease infinite;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .slideshow {
+      flex: 1;
+      width: 80%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .slide {
+      display: none;
+      text-align: center;
+      padding: 40px;
+      border-radius: 20px;
+      width: 100%;
+      max-width: 900px;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    }
+
+    .slide.active {
+      display: block;
+      animation: fadeIn 0.6s ease-in-out;
+    }
+
+    h1, h2 {
+      color: #fff;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+    }
+
+    ul {
+      text-align: left;
+      display: inline-block;
+      margin-top: 20px;
+      color: #f1f1f1;
+      font-size: 18px;
+    }
+
+    ul li {
+      margin: 10px 0;
+    }
+
+    p {
+      color: #f1f1f1;
+      font-size: 18px;
+    }
+
+    .controls {
+      margin: 20px;
+    }
+
+    button {
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: #fff;
+      padding: 12px 24px;
+      margin: 0 10px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 12px;
+      backdrop-filter: blur(10px);
+      transition: 0.3s ease;
+    }
+
+    button:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: scale(1.05);
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(15px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+  <div class="slideshow">
+
+    <!-- Slide 1 -->
+    <section class="slide active">
+      <h1>A Utilização da Análise de Dados para Tomada de Decisões Estratégicas</h1>
+      <h2>Estudo de Caso: Magazine Luiza</h2>
+      <p>Autores: [Nomes do grupo]</p>
+    </section>
+
+    <!-- Slide 2 -->
+    <section class="slide">
+      <h2>Introdução</h2>
+      <ul>
+        <li>Empresas modernas utilizam dados para decisões estratégicas</li>
+        <li>Transformação digital no varejo brasileiro</li>
+        <li>Magalu: de varejista tradicional a ecossistema digital</li>
+      </ul>
+    </section>
+
+    <!-- Slide 3 -->
+    <section class="slide">
+      <h2>Objetivos</h2>
+      <ul>
+        <li>Analisar como dados apoiam decisões estratégicas na Magalu</li>
+        <li>Apresentar casos práticos de uso de análise de dados</li>
+        <li>Discutir impactos, limitações e riscos</li>
+      </ul>
+    </section>
+
+    <!-- Slide 4 -->
+    <section class="slide">
+      <h2>Tipos de Análise</h2>
+      <ul>
+        <li><b>Descritiva:</b> o que aconteceu?</li>
+        <li><b>Diagnóstica:</b> por que aconteceu?</li>
+        <li><b>Preditiva:</b> o que pode acontecer?</li>
+        <li><b>Prescritiva:</b> o que devemos fazer?</li>
+      </ul>
+    </section>
+
+    <!-- Slide 5 -->
+    <section class="slide">
+      <h2>Estudo de Caso: Magalu</h2>
+      <ul>
+        <li>Experiência do cliente: recomendações personalizadas</li>
+        <li>Gestão de estoque: previsão de demanda regional</li>
+        <li>Logística: otimização de rotas de entrega</li>
+        <li>Marketing: atribuição multicanal de campanhas</li>
+      </ul>
+    </section>
+
+    <!-- Slide 6 -->
+    <section class="slide">
+      <h2>KPIs Principais</h2>
+      <ul>
+        <li>NPS (Net Promoter Score)</li>
+        <li>Churn Rate</li>
+        <li>GMV (Gross Merchandise Volume)</li>
+        <li>SLA de entrega</li>
+        <li>Taxa de conversão</li>
+      </ul>
+    </section>
+
+    <!-- Slide 7 -->
+    <section class="slide">
+      <h2>Recomendações Estratégicas</h2>
+      <ul>
+        <li>Expandir personalização com IA generativa</li>
+        <li>Aprimorar predição de ruptura de estoque</li>
+        <li>Campanhas hipersegmentadas de marketing</li>
+        <li>Monitoramento contínuo de churn</li>
+      </ul>
+    </section>
+
+    <!-- Slide 8 -->
+    <section class="slide">
+      <h2>Conclusão</h2>
+      <ul>
+        <li>Magalu utiliza dados para transformar decisões estratégicas</li>
+        <li>Resultados em estoque, logística, marketing e experiência</li>
+        <li>Desafios: qualidade de dados, privacidade, custos</li>
+      </ul>
+    </section>
+
+    <!-- Slide 9 -->
+    <section class="slide">
+      <h2>Encerramento</h2>
+      <p>Obrigada!<br>Dúvidas?</p>
+    </section>
+
+  </div>
+
+  <!-- Botões -->
+  <div class="controls">
+    <button id="prev">⬅ Anterior</button>
+    <button id="next">Próximo ➡</button>
+  </div>
+
+  <script>
+    let slides = document.querySelectorAll(".slide");
+    let currentSlide = 0;
+
+    document.getElementById("next").addEventListener("click", () => {
+      changeSlide(currentSlide + 1);
+    });
+
+    document.getElementById("prev").addEventListener("click", () => {
+      changeSlide(currentSlide - 1);
+    });
+
+    function changeSlide(n) {
+      slides[currentSlide].classList.remove("active");
+      currentSlide = (n + slides.length) % slides.length;
+      slides[currentSlide].classList.add("active");
+    }
+
+    // Atalho com teclas ← →
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight") changeSlide(currentSlide + 1);
+      if (e.key === "ArrowLeft") changeSlide(currentSlide - 1);
+    });
+  </script>
+</body>
+</html>
